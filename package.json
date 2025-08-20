@@ -1,12 +1,15 @@
 {
-  "name": "uno-mcp-fixed",
+  "name": "@iflow-mcp/uno-mcp-fixed",
   "version": "1.0.0",
   "description": "Fixed UNO-MCP server",
-  "main": "dist/index.js",
+  "main": "src/index.js",
   "type": "module",
+  "bin": {
+    "uno-mcp-fixed": "src/index.js"
+  },
   "scripts": {
     "build": "tsc",
-    "start": "node dist/index.js"
+    "start": "node src/index.js"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^0.6.0"
